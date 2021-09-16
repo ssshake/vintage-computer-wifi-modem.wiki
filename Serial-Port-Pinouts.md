@@ -4,7 +4,7 @@ Welcome to the vintage-computer-wifi-modem wiki!
 
 ![](https://github.com/ssshake/vintage-computer-wifi-modem/blob/master/docs/tandy-coco2-pinmapping.jpg?raw=true)
 
-### Sinclair - BT Connector
+### Sinclair - BT Connector - waiting on pin mapping from customer
 
 ![](https://github.com/ssshake/vintage-computer-wifi-modem/blob/master/docs/s-l1600.jpg?raw=true)
 

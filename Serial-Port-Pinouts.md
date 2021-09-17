@@ -8,6 +8,15 @@ Welcome to the vintage-computer-wifi-modem wiki!
 
 ### Sinclair - BT Connector - waiting on pin mapping from customer
 
+Sinclair QL BT631W to Male DB9 (which then plugs into your modem's female DB9 port):
+
+1 to 5
+2 to 3
+3 to 2
+4 to 7
+5 to 8
+6 to 4
+
 ![](https://github.com/ssshake/vintage-computer-wifi-modem/blob/master/docs/s-l1600.jpg?raw=true)
 
 ***
